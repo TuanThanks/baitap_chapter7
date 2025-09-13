@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CD List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="cd-list" class="container">
+        <h2>CD List</h2>
+        <table>
+            <tr>
+                <th>Description</th>
+                <th>Price</th>
+                <th>Action</th>
+            </tr>
+            <tr>
+                <td>86 (the band) - True Life Songs and Pictures</td>
+                <td>$14.95</td>
+                <td><button onclick="addToCart('86 - True Life Songs and Pictures', 14.95)">Add To Cart</button></td>
+            </tr>
+            <tr>
+                <td>Paddlefoot - The first CD</td>
+                <td>$12.05</td>
+                <td><button onclick="addToCart('Paddlefoot - The first CD', 12.05)">Add To Cart</button></td>
+            </tr>
+            <tr>
+                <td>Paddlefoot - The second CD</td>
+                <td>$14.95</td>
+                <td><button onclick="addToCart('Paddlefoot - The second CD', 14.95)">Add To Cart</button></td>
+            </tr>
+            <tr>
+                <td>Joe Rut - Genuine Wood Grained Finish</td>
+                <td>$14.95</td>
+                <td><button onclick="addToCart('Joe Rut - Genuine Wood Grained Finish', 14.95)">Add To Cart</button></td>
+            </tr>
+        </table>
+    </div>
+    <div id="cart-page" class="container" style="display: none;">
+        <h2>Your Cart</h2>
+        <table id="cart-table">
+            <tr>
+                <th>Description</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+                <th>Action</th>
+            </tr>
+        </table>
+        <div class="cart-actions">
+            <button onclick="continueShopping()">Continue Shopping</button>
+            <button onclick="checkout()">Checkout</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
